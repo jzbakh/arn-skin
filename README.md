@@ -16,7 +16,7 @@
 [![Spyware](https://img.shields.io/badge/spyware-0%25-success.svg)](https://github.com/jzbakh/arn-skin/blob/main/extension.js)
 
 <p align="center">
-  <video src="https://github.com/user-attachments/assets/11b1e624-03df-46ab-abf8-b4b3c32c18f6" controls width="100%"></video>
+  <video src="https://github.com/user-attachments/assets/a76b89fd-9af1-4595-927e-fbbc46d2f0c0" controls width="100%"></video>
 </p>
 
 <br>
